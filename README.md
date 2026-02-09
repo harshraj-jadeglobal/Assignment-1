@@ -4,6 +4,8 @@
 
 This repository documents my structured journey of learning Python—from fundamentals to data handling and algorithmic thinking. It serves as both a learning log and a reference for concepts, examples, and practice exercises as I progress.
 
+https://github.com/harshraj-jadeglobal/Assignment-1
+
 ## Learning Goals
 
 * Master Python basics: syntax, variables, and control flow
@@ -19,4 +21,5 @@ This repository documents my structured journey of learning Python—from fundam
 * **02. Python – Variables, Data Types, Control Flow & Functions**
 * **03. Python – Core Syntax & Data Structures**
 * **04. Python – Modules, OOP & Testing Basics**
+
 * **05. Python – NumPy, Pandas & Data Visualization**
